@@ -1,0 +1,998 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Sora:wght@100..800&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+
+/* Remove Default Margin */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Remove White Gap at Top/Bottom */
+html, body {
+    height: 100%;
+}
+
+/* Sets Color Scheme */
+:root {
+    --purple: #421575;
+    --pink: #f4c3ea;
+    --darkblue: #000d44;
+    --lightblue: #d9fffb;
+    --orange: #ff8f3b;
+    --white: #f7f7fa;
+}
+
+body {
+    font-family: "Cormorant+Garamond", serif;
+    color: var(--darkblue);
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Header */
+#main-header {
+    background-color: var(--lightblue);
+    min-height: 20vh;
+    background-position: top center;
+    background-size: cover;
+    width: 100%;
+}
+
+.container {
+    max-width: 1200px;
+    padding: 16px;
+    margin: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    grid-gap: 30px;
+    align-items: center;
+}
+
+.nav-list a {
+    color: var(--white);
+    font-family: "Sora";
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.top-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.bottom-nav {
+    background-color: var(--purple);
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+}
+
+.bottom-nav .nav-list a {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.bottom-nav .nav-list a:hover {
+    transform: scale(1.15);
+    font-weight: bolder;
+}
+
+.bottom-nav .nav-list a.active {
+    transform: scale(1.15);
+    font-weight: bolder;
+}
+
+.nav-list {
+    gap: 50px;
+}
+
+.logo-nav {
+    width: 400px;
+}
+
+.nav-utilities {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.account-icon {
+    width: 50px;
+    margin-left: 10px;
+}
+.cart-icon {
+    width: 60px;
+}
+.search-bar {
+    width: 300px;
+    height: 40px;
+    padding: 10px 15px;
+    border-radius: 20px;
+    border-style: none;
+    outline: none;
+}
+
+
+/* Homepage Hero */
+#hero {
+    overflow: hidden;
+    background-color: var(--lightblue);
+    min-height: 40vh;
+    display: flex;
+    align-items: center;
+    padding-top: 20px;
+}
+
+#hero .container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    position: relative;
+}
+
+.hero-image img {
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    object-fit: cover;
+    padding-bottom: 10px;
+}
+
+.hero-content {
+    position: relative;
+}
+
+.welcome {
+    font-size: 25px;
+    font-family: "Cormorant+Garamond";
+    padding-bottom: 15px;
+}
+
+.main-title {
+    font-size: 50px;
+    font-family: "Sora";
+    line-height: 53px;
+}
+
+.main-subhead {
+    font-size: 35px;
+    font-family: "Cormorant+Garamond";
+    padding-bottom: 310px;
+}
+
+.btn {
+    padding: 10px 15px;
+    background: transparent;
+    outline: none;
+    cursor: pointer;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+}
+
+.btn-hero1 {
+    background-color: var(--purple);
+    border: none;
+    color: var(--white);
+    font-weight: bold;
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.btn-hero2 {
+    background-color: var(--orange);
+    border: none;
+    color: var(--darkblue);
+    font-weight: bold;
+    font-size: 20px;
+}
+/* Homepage About */
+#short-about {
+    background-color: var(--pink);
+    padding: 20px 0;
+}
+
+#short-about .container {
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: left;
+    grid-gap: 5px;
+}
+
+#short-about .container .short-about-left h2 {
+    font-family: "Sora", sans-serif;
+    font-size: 40px;
+    text-align: left;
+    padding-bottom: 10px;
+}
+
+#short-about .container .short-about-right {
+    padding-top: 50px;
+}
+#short-about .container .short-about-right p {
+    font-family: "Cormorant+Garamond", serif;
+    font-size: 25px;
+    padding-top: 20px;
+    color: var(--darkblue);
+}
+
+.about-image {
+    width: 500px;
+    height: 500px;
+}
+
+.btn-short-about {
+    background-color: var(--darkblue);
+    border: none;
+    color: var(--white);
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: 230px;
+}
+
+
+/* Homepage Calendar */
+#calendar {
+    background-color: var(--white);
+    min-height: 500px;
+}
+
+#calendar .container {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-gap: 16px;
+    padding-bottom: 40px;
+}
+
+.calendar-header {
+    text-align: center;
+    font-family: "Sora";
+    font-size: 40px;
+    color: var(--darkblue);
+    padding-top: 40px;
+    padding-bottom: 10px;
+}
+
+.calendar-image {
+    width: 900px;
+    height: 700px;
+}
+
+.calendar-description {
+    font-family: "Cormorant+Garamond", serif;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.btn-events {
+    background-color: var(--purple);
+    border: none;
+    color: var(--white);
+    font-weight: bold;
+    font-size: 20px;
+}
+
+
+
+
+/* Contact Start */
+#contact {
+    background-color: var(--lightblue);
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+#contact .container {
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: left;
+    grid-gap: 25px;
+}
+
+.form-header {
+    font-family: "Sora", sans-serif;
+    font-size: 40px;
+}
+
+#contact .container .contact-left h3 {
+    font-size: 25px;
+    font-family: "Cormorant+Garamond", serif;
+    font-weight: normal;
+}
+
+.location-bold {
+    font-weight: bold;
+}
+/* Contact Form */
+form, fieldset {
+    /* Removes Default Border Styling */
+    all: unset;
+    margin-top: 10px;
+}
+
+fieldset legend {
+    font-weight: bold;
+    font-size: 25px;
+    font-family: "Sora", sans-serif;
+    padding-bottom: 5px;
+}
+
+.form-grid {
+    width: fit-content;
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+label {
+    display: flex;
+    padding-bottom: 1%;
+    font-family: "Cormorant+Garamond", serif;
+    font-weight: bold;
+}
+
+.textbox {
+    width: 500px;
+    padding: 10px;
+    border-radius: 10px;
+    border-style: none;
+    outline: none;
+    color: var(--darkblue);
+    margin-bottom: 1%;
+    font-family: "Sora", sans-serif;
+}
+
+.message-textbox {
+    width: 500px;
+    height: 150px;
+    padding: 10px;
+    border-radius: 10px;
+    border-style: none;
+    outline: none;
+    color: var(--darkblue);
+    margin-bottom: 1%;
+    font-family: "Sora", sans-serif;
+}
+
+form .submit {
+    margin-top: 8px;
+    border: none;
+    display: block;
+    padding: 2%;
+    background-color: var(--orange);
+    font-size: 1em;
+    font-weight: bold;
+    border-radius: 10px;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.submit:hover {
+    transform: scale(1.08);
+}
+/* Contact Fundraiser Start */
+#fundraiser {
+    background-color: var(--pink);
+    padding: 40px 0;
+}
+
+#fundraiser .container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    position: relative;
+}
+
+#fundraiser summary {
+    font-family: "Sora", sans-serif;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#fundraiser h2 {
+    font-family: "Cormorant+Garamond", serif;
+    font-size: 40px;
+    text-align: center;
+}
+
+.poster {
+    padding-right: 16px;
+}
+
+#fundraiser .container .fundraiser-right h4 {
+    font-family: "Sora", sans-serif;
+    font-size: 25px;
+    text-align: left;
+    padding-bottom: 10px;
+    padding-top: 5px;
+}
+
+#fundraiser .container .fundraiser-right p {
+    font-family: "Cormorant+Garamond", serif;
+    font-size: 25px;
+}
+
+.fundraiser-button {
+    margin-top: 20px;
+    background-color: var(--darkblue);
+    color: var(--white);
+    border: none;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px 15px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.fundraiser-button:hover {
+    transform: scale(1.08);
+}
+
+
+
+
+
+/* About Start */
+#about-main {
+    background-color: var(--lightblue);
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+#about-main .container {
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: left;
+    grid-gap: 25px;
+}
+
+#about-main .container h2 {
+    font-family: "Sora", sans-serif;
+    font-size: 40px;
+    text-align: left;
+    line-height: 40px;
+}
+
+#about-main .container h3 {
+    font-size: 30px;
+    line-height: 30px;
+    padding-top: 5px;
+    padding-bottom: 20px;
+}
+
+#about-main .container p {
+    font-family: "Cormorant+Garamond", serif;
+    font-size: 25px;
+    color: var(--darkblue);
+}
+/* About Mission */
+#mission {
+    background-color: var(--darkblue);
+    padding-top: 20px;
+    padding-bottom: 30px;
+}
+
+#mission .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    grid-gap: 25px;
+}
+
+#mission h2 {
+    color: var(--white);
+    font-family: "Sora", sans-serif;
+    font-size: 40px;
+    text-align: center;
+    padding-top: 10px;
+    margin-bottom: 10px;
+}
+
+#mission .container .values h3 {
+    color: var(--white);
+}
+
+#mission .container .values p {
+    color: var(--white);
+}
+
+#mission .container .values h3 {
+    font-family: "Sora", sans-serif;
+    font-size: 30px;
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+#mission .container .values p {
+    font-family: "Cormorant+Garamond", serif;
+    font-size: 25px;
+    text-align: center;
+}
+
+.values:not(:last-child) {
+    border-right: 2px solid var(--white);
+}
+
+.values {
+    padding: 0 25px;
+}
+/* About Conduct */
+#code-of-conduct {
+    background-color: var(--orange);
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+#code-of-conduct .container {
+    display: block;
+}
+
+#code-of-conduct .container h2 {
+    color: var(--darkblue);
+    font-family: "Sora", sans-serif;
+    font-size: 40px;
+    text-align: center;
+}
+
+.conduct-subhead {
+    font-family: "Cormorant+Garamond", serif;
+    font-size: 30px;
+    text-align: center;
+    padding-bottom: 30px;
+    line-height: 32px;
+}
+
+.conduct-list li::marker {
+    color: var(--darkblue);
+    font-family: "Sora", sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+#code-of-conduct .container .conduct-list h3 {
+    font-family: "Sora", sans-serif;
+    font-size: 25px;
+    text-align: left;
+}
+
+#code-of-conduct .container .conduct-list h3:first-child {
+    border-top: 2px dotted var(--darkblue);
+    padding: 5px;
+}
+
+#code-of-conduct .container .conduct-list p {
+    font-family: "Cormorant+Garamond", serif;
+    font-size: 25px;
+    text-align: left;
+    padding-bottom: 15px;
+}
+
+#code-of-conduct .container .conduct-note p {
+    font-family: "Cormorant+Garamond", serif;
+    font-size: 25px;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.about-cta {
+    text-align: right;
+    padding-top: 10px;
+}
+
+.about-cta-header {
+    text-align: right;
+    font-family: "Sora", sans-serif;
+    font-size: 30px;
+    padding-bottom: 10px;
+    padding-right: 15px;
+}
+
+.about-cta-btn1 {
+    padding: 10px 15px;
+    border-radius: 15px;
+    background-color: var(--purple);
+    border: none;
+    color: var(--white);
+    font-weight: bold;
+    font-size: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.about-cta-btn1:hover {
+    transform: scale(1.08);
+}
+
+.about-cta-btn2 {
+    padding: 10px 15px;
+    border-radius: 15px;
+    background-color: var(--white);
+    border: none;
+    color: var(--darkblue);
+    font-weight: bold;
+    font-size: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.about-cta-btn2:hover {
+    transform: scale(1.08);
+}
+
+
+
+
+
+/* Event Start */
+
+/* Event Hero Start */
+#events-hero {
+    position: relative;
+    height: 400px;
+
+    background-image: url("images/playing-mtg.jpg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.events-text {
+    position: relative;
+    color: var(--white);
+    z-index: 1;
+}
+
+.events-text h1 {
+    font-family: "Sora", sans-serif;
+    font-size: 50px;
+    margin-bottom: -10px;
+}
+
+.events-text p {
+    font-family: "Sora", sans-serif;
+    font-size: 30px;
+}
+
+/* Event Cardlist Start */
+#event-cardlist {
+    background-color: var(--lightblue);
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+.event-cardlist-header {
+    font-family: "Sora", sans-serif;
+    font-size: 40px;
+    text-align: center;
+    padding-bottom: 20px;
+}
+/* Event Slider Start */
+.event-slider {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding-bottom: 15px;
+    scroll-behavior: smooth;
+    scroll-snap-align: start;
+}
+.event-card {
+    text-align: left;
+}
+.event-card-img {
+    width: 250px;
+    border: 5px solid var(--purple);
+    border-radius: 15px;
+}
+.event-card h3 {
+    font-family: "Sora", sans-serif;
+    font-size: 20px;
+    line-height: 20px;
+    padding-bottom: 3px;
+    padding-top: 7px;
+}
+.event-card h2 {
+    font-family: "Cormorant+Garamond", serif;
+    font-size: 17px;
+}
+.event-card p {
+    font-family: "Sora", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    padding-bottom: 5px;
+}
+#event-cardlist .container .event-slider .event-card button {
+    background-color: var(--darkblue);
+    border: none;
+    color: var(--white);
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px 15px;
+    border-radius: 15px;
+}
+
+/* Event Posters Start */
+#commander-league-posters {
+    background-color: var(--pink);
+    padding: 40px 0;
+}
+
+#commander-league-posters .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.event-poster {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+}
+
+#commander-league-posters summary {
+    font-family: "Sora", sans-serif;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    padding-bottom: 8px;
+}
+
+/* Commander Leaderboard Start */
+#commander-league-leaderboard {
+    background-color: var(--white);
+    padding: 40px 20px;
+}
+
+#commander-league-leaderboard .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+#commander-league-leaderboard summary {
+    font-family: "Sora", sans-serif;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    padding-bottom: 8px;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 1200px;
+    font-size: 25px;
+}
+
+td, th {
+    border: 2px solid var(--darkblue);
+    text-align: center;
+    padding: 10px;
+    font-family: "Cormorant+Garamond", serif;
+}
+
+tr:nth-child(even) {
+    background-color: var(--darkblue);
+    color: var(--white);
+}
+
+
+
+
+/* Store Start */
+#preorder {
+    background-color: var(--lightblue);
+    padding: 20px 0;
+}
+
+#preorder .container {
+    display: grid;
+    align-items: left;
+    grid-gap: 5px;
+}
+
+#preorder .container h1 {
+    font-family: "Sora", sans-serif;
+    font-size: 40px;
+    text-align: left;
+    padding-bottom: 10px;
+}
+
+#preorder .container h2 {
+    font-family: "Cormorant+Garamond", serif;
+    font-size: 35px;
+    text-align: left;
+}
+
+#preorder .container h3 {
+    font-family: "Cormorant+Garamond", serif;
+    font-size: 28px;
+    text-align: left;
+    padding-bottom: 10px;
+}
+
+.product-grid {
+    display: flex;
+    align-items: stretch;
+    flex-flow: row wrap;
+    justify-content: left;
+    gap: 10px;
+}
+
+#preorder h4 {
+    font-family: "Sora", sans-serif;
+    font-size: 20px;
+}
+
+.shop {
+    margin: 5px;
+    padding: 5px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    flex: auto;
+    overflow: hidden;
+    background: var(--white);
+    border: 4px solid var(--purple);
+    border-radius: 10px;
+}
+
+.photo img {
+    order: -1;
+    width: 200px;
+    object-fit: cover;
+    height: 150px;
+}
+
+.price {
+    font-weight: bold;
+    font-family: "Sora", sans-serif;
+    font-size: 20px;
+    padding: 5px;
+    width: 100%;
+    margin-top: auto;
+    text-align: left;
+    padding-bottom: 5px;
+}
+
+.shop-btn {
+    background-color: var(--purple);
+    border: none;
+    color: var(--white);
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 185px;
+    margin: 0 auto;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.shop-btn:hover {
+    transform: scale(1.08);
+}
+
+/* Shop Info Start */
+#shop-info {
+    background-color: var(--pink);
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+#shop-info .container {
+    display: block;
+}
+
+#shop-info .container h2 {
+    font-family: "Sora", sans-serif;
+    font-size: 40px;
+    padding-bottom: 20px;
+}
+
+#shop-info .container p {
+    font-family: "Cormorant+Garamond", serif;
+    font-size: 25px;
+    padding-bottom: 20px;
+}
+
+#shop-info .container h4 {
+    font-family: "Sora", sans-serif;
+    font-size: 30px;
+    padding-bottom: 5px;
+}
+
+#shop-info .container button {
+    background-color: var(--orange);
+    color: var(--darkblue);
+    border: none;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+
+
+
+
+
+
+/* Footer Start */
+footer {
+    margin-top: 0;
+    position: sticky;
+    top: 100vh;
+    background-color: var(--purple);
+}
+
+footer .container {
+    display: flex;
+    padding: 20px 16px;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--white);
+}
+
+.footer-list {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    column-gap: 16px;
+}
+
+.footer-list a {
+    font-family: "Sora";
+    color: var(--white);
+}
+
+.copyright {
+    text-align: center;
+    padding-bottom: 20px;
+    color: var(--white);
+}
+
+.contact-social-container img {
+    width: 40px;
+    margin-right: 5px;
+}
